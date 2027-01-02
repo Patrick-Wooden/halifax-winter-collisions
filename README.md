@@ -10,7 +10,7 @@ With traffic in Halifax already so bad, I was curious whether winter weather has
 
 ## Status
 - [x] Download collision data
-- [ ] Download weather data
+- [x ] Download weather data
 - [ ] Clean and load into SQL
 - [ ] Answer the questions
 - [ ] Power BI dashboard
